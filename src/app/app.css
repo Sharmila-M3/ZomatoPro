@@ -1,0 +1,48 @@
+/* Brand logo */
+.navbar-brand {
+  letter-spacing: 1px;
+}
+
+/* Nav links */
+.nav-link {
+  position: relative;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #ffc107 !important;
+}
+
+/* Underline animation */
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: white;
+  left: 0;
+  bottom: 0;
+  transition: 0.3s;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Search bar */
+.search-input {
+  border-radius: 20px;
+  padding: 5px 15px;
+  border: none;
+  outline: none;
+}
+
+/* Buttons */
+.btn-outline-light {
+  border-radius: 20px;
+}
+
+.btn-light {
+  border-radius: 20px;
+}

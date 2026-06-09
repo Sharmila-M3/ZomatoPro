@@ -1,0 +1,124 @@
+/* ✅ HERO SECTION */
+.hero-section {
+  height: 500px;
+  background: url("https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.overlay {
+  height: 100%;
+  width: 100%;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay h1 {
+  font-size: 42px;
+  font-weight: bold;
+}
+
+.overlay p {
+  font-size: 18px;
+}
+
+/* ✅ SEARCH BOX */
+.search-box {
+  margin-top: 15px;
+  display: flex;
+}
+
+.search-box input {
+  padding: 10px;
+  width: 250px;
+  border: none;
+  border-radius: 20px 0 0 20px;
+}
+
+.search-box button {
+  padding: 10px 20px;
+  border: none;
+  background: #e23744;
+  color: white;
+  border-radius: 0 20px 20px 0;
+}
+
+/* ✅ CATEGORY CARDS */
+.category-card {
+  position: relative;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.category-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.category-content {
+  position: absolute;
+  bottom: 0;
+  color: white;
+  background: rgba(0,0,0,0.6);
+  width: 100%;
+  padding: 10px;
+}
+
+.category-card:hover {
+  transform: scale(1.05);
+}
+
+/* ✅ FEATURES */
+.why-card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  text-align: center;
+  margin: 15px 0;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.why-card:hover {
+  transform: translateY(-10px);
+  background: #e23744;
+  color: white;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* Icon Circle */
+.icon {
+  font-size: 30px;
+  background: #ffeaea;
+  color: #e23744;
+  width: 70px;
+  height: 70px;
+  margin: auto;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+.why-card:hover .icon {
+  background: white;
+  color: #e23744;
+}
+
+.why-card h5 {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.why-card p {
+  font-size: 14px;
+}

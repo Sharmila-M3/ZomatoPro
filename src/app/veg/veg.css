@@ -1,0 +1,49 @@
+/* Card Style */
+.zomato-card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.3s;
+  background: white;
+  box-shadow: 0px 0px 1px black;
+}
+
+/* Hover Effect */
+.zomato-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Image */
+.card-img-top {
+  height: 200px;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* Restaurant Name */
+.restaurant {
+  font-size: 14px;
+  color: gray;
+}
+
+/* Rating */
+.rating {
+  background: green;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+/* Price */
+.price {
+  color: #e23744;
+  font-weight: bold;
+}
+
+/* Delivery Time */
+.delivery {
+  font-size: 13px;
+  color: #777;
+}
